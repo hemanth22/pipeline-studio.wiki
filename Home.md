@@ -5,7 +5,7 @@ pipeline {
     agent any
 
     environment {
-        SOURCE_BRANCH_NAME = 'master'
+        SOURCE_BRANCH_NAME = "${params.SOURCE_BRANCH_NAME}"
         RELEASE_BRANCH_NAME = "${params.RELEASE_BRANCH_NAME}"
         GITHUB_SOURCE_URL = "${params.GITHUB_SOURCE_URL}"
         ANSIBLE_PLAYBOOK = 'deploy.playbook'
